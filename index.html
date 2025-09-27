@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Chosen Palette: Jetweb Labs Executive Suite -->
+    <!-- Application Structure Plan: A high-level, strategic single-page blueprint for a C-suite executive. The information architecture is structured into three main acts: The Mission, The 90-Day Foundation, and The Future. This narrative approach frames the role as a journey of building. The design is minimalist and professional, using cards and timelines to present strategic pillars and phased objectives, reinforcing the architectural theme. -->
+    <!-- Visualization & Content Choices: Report Info: CFO's role and responsibilities -> Goal: Onboard a founding partner and define his strategic impact. -> Viz/Presentation: Icon-driven cards for the 'Core Mandate', a phased timeline for 'The First 90 Days', and a clear text block for 'Path to Equity'. -> Interaction: Subtle scroll animations. -> Justification: The focus is on clarity and strategic weight, not complex interactions. The layout conveys a sense of building block by building block, aligning with the architectural metaphor of his role. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <title>Jetweb Labs - CFO: The Architect's Blueprint</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --brand-orange: #FF6B00; --brand-blue: #0077B6; --dark-bg: #0A0A0A; --light-text: #E1E1E1; }
+        html { background-color: var(--dark-bg); }
+        body { font-family: 'Inter', sans-serif; background-color: var(--dark-bg); color: var(--light-text); }
+        h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; color: #FFFFFF; }
+        .fade-in-section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+        .fade-in-section.is-visible { opacity: 1; transform: translateY(0); }
+        .timeline-item::before { content: ''; position: absolute; left: 1.5rem; top: 1.5rem; bottom: -1.5rem; width: 2px; background-color: #374151; transform: translateX(-50%); }
+        .timeline-item:last-child::before { display: none; }
+        .timeline-dot { position: absolute; left: 1.5rem; top: 1.5rem; height: 1.5rem; width: 1.5rem; display: flex; align-items: center; justify-content: center; border-radius: 9999px; background-color: var(--dark-bg); border: 2px solid var(--brand-blue); transform: translateX(-50%); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="max-w-6xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <header class="text-center mb-16 fade-in-section">
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight">The Architect's Blueprint</h1>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-blue-500">CHIEF FINANCIAL OFFICER'S PLAYBOOK</h2>
+            <p class="mt-4 text-lg text-gray-400">Welcome, Harsh. This is the blueprint for building the financial engine of our empire.</p>
+        </header>
+
+        <!-- A Letter from Leadership -->
+        <section class="mb-16 fade-in-section">
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700">
+                <h3 class="text-2xl font-bold mb-4">Harsh, A Message From Your Partners</h3>
+                <p class="text-gray-300 mb-4">Welcome to the command center. We're not hiring you as an employee; we are bringing you in as a founding partner, a co-architect of the future. The CEO and I are focused on building the product and creating the market demand. Your mission is to build the financial fortress that will support and scale this entire operation. Your MBA gives you the tools, but your vision and strategic mind are why you are here.</p>
+                <p class="text-gray-300">We are a startup with zero financial infrastructure. You are inheriting a blank slate—a challenge and an immense opportunity. You will build our systems, define our financial strategy, and guide our decisions with data, not just gut feeling. This document outlines the mission. We trust you to execute it. Let's build a company that lasts.</p>
+            </div>
+        </section>
+
+        <!-- Chapter 1: Your Core Mandate -->
+        <section class="mb-16 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-8">Chapter 1: Your Core Mandate (The Three Pillars)</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">Your role as CFO of Jetweb Labs is defined by three critical functions. Master these, and we will thrive.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 h-full">
+                    <div class="text-5xl mb-3">🛡️</div>
+                    <h4 class="text-xl font-bold mb-2">1. Guard the Treasury</h4>
+                    <p class="text-gray-400">Cash is our lifeblood. Your primary duty is to manage our cash flow with ruthless efficiency. You will ensure we are paid on time, our expenses are lean, and we always know our financial position.</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 h-full">
+                    <div class="text-5xl mb-3">🗺️</div>
+                    <h4 class="text-xl font-bold mb-2">2. Chart the Future</h4>
+                    <p class="text-gray-400">You are our navigator. Through financial modeling, planning, and analysis (FP&A), you will show us where we are going, identify risks, and uncover opportunities for growth before anyone else sees them.</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-xl border border-gray-700 h-full">
+                    <div class="text-5xl mb-3">⚙️</div>
+                    <h4 class="text-xl font-bold mb-2">3. Build the Engine</h4>
+                    <p class="text-gray-400">We have no systems. You will build them from scratch. You will implement the accounting, invoicing, payment, and reporting systems that will allow us to scale from 1 client to 1,000 without breaking.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Chapter 2: The First 90 Days -->
+        <section class="mb-16 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-8">Chapter 2: The First 90 Days (Laying the Foundation)</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">Your initial focus is on building our core financial infrastructure. This is a one-time setup that will pay dividends for years.</p>
+            <div class="relative">
+                <div class="timeline-item relative pl-16 pb-10">
+                    <div class="timeline-dot"></div>
+                    <p class="text-blue-500 font-semibold">Phase 1 (Month 1): Legal & System Setup</p>
+                    <h3 class="text-2xl font-bold mt-1 mb-2">Build the Bedrock</h3>
+                    <ul class="list-disc list-inside text-gray-300 space-y-1">
+                        <li>Establish the official company bank account.</li>
+                        <li>Complete PAN, TAN, and GST registration for Jetweb Labs.</li>
+                        <li>Select and implement accounting software (Recommendation: Zoho Books).</li>
+                        <li>Set up our payment gateway (Recommendation: Razorpay) and invoicing system.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item relative pl-16 pb-10">
+                    <div class="timeline-dot"></div>
+                    <p class="text-blue-500 font-semibold">Phase 2 (Month 2): Modeling & Strategy</p>
+                    <h3 class="text-2xl font-bold mt-1 mb-2">Create the Blueprint</h3>
+                     <ul class="list-disc list-inside text-gray-300 space-y-1">
+                        <li>Build our first 12-month financial model (revenue projections, cost analysis, cash flow forecast).</li>
+                        <li>Analyze our current pricing. Develop a tiered pricing strategy (e.g., Bronze, Silver, Gold packages) for `jetweb.co.in` to increase average deal value.</li>
+                        <li>Define our key financial KPIs (e.g., Gross Margin, CAC, Runway).</li>
+                    </ul>
+                </div>
+                <div class="timeline-item relative pl-16">
+                    <div class="timeline-dot"></div>
+                    <p class="text-blue-500 font-semibold">Phase 3 (Month 3): Operational Rhythm</p>
+                    <h3 class="text-2xl font-bold mt-1 mb-2">Establish the Cadence</h3>
+                     <ul class="list-disc list-inside text-gray-300 space-y-1">
+                        <li>Implement a weekly cash flow review meeting with the CEO.</li>
+                        <li>Produce our first official Monthly Financial Report (P&L, Balance Sheet, Budget vs. Actuals).</li>
+                        <li>Streamline the process from "Deal Closed" to "Invoice Sent" to "Payment Received."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 3: Your Future with Jetweb Labs -->
+        <section class="fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-8">Chapter 3: Your Future (Equity & Partnership)</h2>
+            <p class="text-center text-gray-400 mb-8 max-w-3xl mx-auto">We are partners in this venture. This section outlines your path from sweat equity to a formal stake in the empire we are building together.</p>
+            <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700">
+                <h3 class="text-2xl font-bold mb-4">The Path to Equity</h3>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-lg font-semibold text-gray-300">Current Status: Founding Partner</h4>
+                        <p class="text-gray-400">You are currently operating on a sweat-equity basis. You are not taking a salary. Your compensation is your foundational role and your future stake in the company's success.</p>
+                    </div>
+                    <div class="border-t border-gray-700 pt-6">
+                        <h4 class="text-lg font-semibold text-orange-500">The Milestone: First Revenue Target</h4>
+                        <p class="text-gray-400">Upon the company achieving its first **₹1,00,000 (one lakh) in cumulative gross revenue**, we will engage legal counsel to draft and execute a formal Founders' Agreement. This agreement will grant you a significant and pre-agreed percentage of equity in Jetweb Labs, officially cementing your position as a co-owner.</p>
+                    </div>
+                     <div class="border-t border-gray-700 pt-6">
+                        <h4 class="text-lg font-semibold text-gray-300">Future Compensation: Profit-Driven</h4>
+                        <p class="text-gray-400">Once the company achieves consistent profitability (a metric you will define and track), we will collectively decide on sustainable salaries or "owner's draws" for the founding team. Your financial models will be the guide for this decision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const sections = document.querySelectorAll('.fade-in-section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</body>
+</html>
